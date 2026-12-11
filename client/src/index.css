@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+
+.grayColor{
+    background-color: rgba(24, 21, 21, 0.719);
+}
